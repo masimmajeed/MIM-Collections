@@ -1,2 +1,2 @@
-# MIM-Collections
+# index.html
 Product catalog website
